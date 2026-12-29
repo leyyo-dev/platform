@@ -1,403 +1,391 @@
 [
   {
     "name": ".github",
-    "description": "Leyyo’nun GitHub organizasyon profili ve ortak depo belgeleri.",
+    "description": "Organization profile and shared repository documents for Leyyo on GitHub.",
     "color": "#403B3A",
     "glyph": "github"
   },
   {
     "name": "app-mono",
-    "description": "Uygulamaların üzerinde kurulduğu ortak bileşenler.",
+    "description": "Shared components for building Leyyo applications.",
     "color": "#5D5146",
     "glyph": "app"
   },
   {
     "name": "broker-mono",
-    "description": "Mesaj broker’larına bağlanmak için ortak arayüz ve sağlayıcılar.",
+    "description": "Common interfaces and providers for connecting to message brokers.",
     "color": "#8E2457",
     "glyph": "broker"
   },
   {
     "name": "bucket-mono",
-    "description": "Nesne depolama servislerine erişim için bucket adaptörleri.",
+    "description": "Adapters for accessing object storage buckets.",
     "color": "#8B4F1D",
     "glyph": "bucket"
   },
   {
     "name": "cache-mono",
-    "description": "Önbellek servisleri için ortak arayüz ve adaptörler.",
+    "description": "Common interfaces and adapters for cache services.",
     "color": "#3F6212",
     "glyph": "cache"
   },
   {
     "name": "caller-mono",
-    "description": "Çağrı yaşam döngüsü için yeniden kullanılabilir ara katmanlar.",
+    "description": "Reusable middleware for the call lifecycle.",
     "color": "#A23540",
     "glyph": "caller"
   },
   {
     "name": "cli-mono",
-    "description": "Leyyo monorepo’larını yönetmek, komut çalıştırmak ve paket yayımlamak için CLI.",
+    "description": "Command-line tools for managing Leyyo monorepos, running commands, and publishing packages.",
     "color": "#9A3412",
     "glyph": "terminal"
   },
   {
     "name": "cloud-mono",
-    "description": "Bulut sağlayıcılarının kimlik bilgileri ve bağlantı ayarları.",
+    "description": "Credentials and connection settings for cloud providers.",
     "color": "#176B65",
     "glyph": "cloud"
   },
   {
     "name": "columnar-mono",
-    "description": "Sütun odaklı veritabanlarına bağlanmak için adaptörler.",
+    "description": "Adapters for connecting to column-oriented databases.",
     "color": "#526620",
     "glyph": "columns"
   },
   {
     "name": "common-mono",
-    "description": "Leyyo’nun ortak çekirdeği, DTO altyapısı, hata tipleri ve altyapı sözleşmeleri.",
+    "description": "Leyyo’s shared core, DTO infrastructure, error types, and infrastructure contracts.",
     "color": "#285F47",
     "glyph": "core"
   },
   {
     "name": "cqrs-mono",
-    "description": "Komutları ve sorguları ilgili işleyicilere yönlendiren CQRS bileşenleri.",
+    "description": "CQRS components that route commands and queries to their handlers.",
     "color": "#9A3162",
     "glyph": "cqrs"
   },
   {
     "name": "delayed-mono",
-    "description": "Belirli bir zamanda bir kez çalışacak kalıcı işler.",
+    "description": "Persistent one-off jobs scheduled to run at a specified time.",
     "color": "#9F2934",
     "glyph": "delayed"
   },
   {
     "name": "doc-mono",
-    "description": "DTO ve tiplerden API belgeleri ile şema üreten sağlayıcılar.",
+    "description": "Providers that generate API documentation and schemas from types and DTOs.",
     "color": "#A16207",
     "glyph": "api-doc"
   },
   {
     "name": "docker-compose",
-    "description": "Leyyo projelerinin geliştirme ve test ortamları için Docker Compose servisleri.",
+    "description": "Docker Compose services for developing and testing Leyyo projects.",
     "color": "#75611A",
     "glyph": "containers"
   },
   {
     "name": "document-mono",
-    "description": "Belge tabanlı veritabanları için ortak arayüz ve adaptörler.",
+    "description": "Common interfaces and adapters for document databases.",
     "color": "#7E5518",
     "glyph": "document-db"
   },
   {
     "name": "email-mono",
-    "description": "E-posta göndermek için ortak arayüz ve sağlayıcılar.",
+    "description": "Common interfaces and providers for sending email.",
     "color": "#A44146",
     "glyph": "email"
   },
   {
     "name": "entity-mono",
-    "description": "Varlıkların modellenmesi, saklanması ve yaşam döngüsü için bileşenler.",
+    "description": "Components for modeling, storing, and managing the lifecycle of entities.",
     "color": "#805317",
     "glyph": "entity"
   },
   {
     "name": "error-mono",
-    "description": "Seçilen uygulama hatalarını maskeleyip hata izleme servislerine bildiren adaptörler.",
+    "description": "Adapters that mask selected application errors and report them to error trackers.",
     "color": "#B4232D",
     "glyph": "error"
   },
   {
     "name": "file-mono",
-    "description": "Devam ettirilebilir dosya yükleme, doğrulama ve içerik inceleme bileşenleri.",
+    "description": "Components for resumable file uploads, validation, and content inspection.",
     "color": "#995B20",
     "glyph": "file"
   },
   {
     "name": "flow-mono",
-    "description": "Durum makineleri ve telafi adımları içeren saga akışları.",
+    "description": "State machines and saga workflows with compensating steps.",
     "color": "#8B214A",
     "glyph": "flow"
   },
   {
     "name": "graphdb-mono",
-    "description": "Graf veritabanları için ortak bağlantı modeli ve adaptörler.",
+    "description": "A common connection model and adapters for graph databases.",
     "color": "#25673F",
     "glyph": "graph"
   },
   {
     "name": "graphql-mono",
-    "description": "GraphQL API’leri ve resolver’lar için uygulama bileşenleri.",
+    "description": "Application components for GraphQL APIs and resolvers.",
     "color": "#A11E60",
     "glyph": "graphql"
   },
   {
     "name": "grpc-mono",
-    "description": "gRPC servisleriyle iletişim kurmak için altyapı bileşenleri.",
+    "description": "Infrastructure components for communicating with gRPC services.",
     "color": "#733C42",
     "glyph": "grpc"
   },
   {
     "name": "history-mono",
-    "description": "Kayıt değişikliklerinin ne zaman ve kim tarafından yapıldığını saklayan geçmiş katmanı.",
+    "description": "A history layer that records when records changed and who changed them.",
     "color": "#665032",
     "glyph": "history"
   },
   {
     "name": "http-mono",
-    "description": "HTTP istemcileri için ortak arayüz ve adaptörler.",
+    "description": "Common interfaces and adapters for HTTP clients.",
     "color": "#26746C",
     "glyph": "http"
   },
   {
     "name": "i18n-mono",
-    "description": "Yerelleştirilmiş metin katalogları, kaynak paketleri ve uzak metin servisi sözleşmesi.",
+    "description": "Localized text catalogs, resource bundles, and a contract for remote text sources.",
     "color": "#57721F",
     "glyph": "language"
   },
   {
     "name": "legacy-mono",
-    "description": "FTP, SFTP, SSH, LDAP, SOAP ve IMAP gibi eski sistemlere bağlantı adaptörleri.",
+    "description": "Connection adapters for legacy systems such as FTP, SFTP, SSH, LDAP, SOAP, and IMAP.",
     "color": "#664538",
     "glyph": "legacy"
   },
   {
-    "name": "leyyo-ui-base",
-    "description": "Leyyo kullanıcı arayüzü projeleri için temel depo.",
-    "color": "#77564C",
-    "glyph": "ui"
-  },
-  {
     "name": "llm-mono",
-    "description": "Büyük dil modeli sağlayıcıları için ortak arayüz ve adaptörler.",
+    "description": "Common interfaces and adapters for large language model providers.",
     "color": "#7F334B",
     "glyph": "llm"
   },
   {
     "name": "lock-mono",
-    "description": "Dağıtık işlerde süreli kilit ve kilit yenileme sağlayan altyapı.",
+    "description": "Infrastructure for leasing and renewing distributed locks.",
     "color": "#554A40",
     "glyph": "lock"
   },
   {
     "name": "log-mono",
-    "description": "Uygulama günlükleri için kayıt şemaları, yazıcılar ve sağlayıcılar.",
+    "description": "Schemas, writers, and providers for application logs.",
     "color": "#9F4B38",
     "glyph": "log"
   },
   {
     "name": "migrate-mono",
-    "description": "Veri kaynaklarında sürümlü şema geçişleri ve başlangıç verileri için ortak motor.",
+    "description": "A shared engine for versioned schema migrations and seed data.",
     "color": "#5D691B",
     "glyph": "migrate"
   },
   {
     "name": "mqtt-mono",
-    "description": "MQTT yayınları, abonelikler ve IoT bağlantıları için sağlayıcılar.",
+    "description": "Providers for MQTT publishing, subscriptions, and IoT connections.",
     "color": "#3B6C2C",
     "glyph": "mqtt"
   },
   {
-    "name": "named-color",
-    "description": "Adlandırılmış renkleri ve renk sınıflarını modelleyen kütüphane.",
-    "color": "#9C4661",
-    "glyph": "color"
-  },
-  {
     "name": "newsql-mono",
-    "description": "Leyyo’nun SQL katmanı üzerinden NewSQL veritabanlarına bağlanan adaptörler.",
+    "description": "Adapters that connect NewSQL databases through Leyyo’s SQL layer.",
     "color": "#29605B",
     "glyph": "newsql"
   },
   {
     "name": "orm-mono",
-    "description": "Prisma, TypeORM ve diğer ORM’leri Leyyo’ya bağlayan adaptörler.",
+    "description": "Adapters that connect Prisma, TypeORM, and other ORMs to Leyyo.",
     "color": "#376B5A",
     "glyph": "orm"
   },
   {
     "name": "outbox-mono",
-    "description": "İşlem içinde kaydedilen mesajları işlem tamamlandıktan sonra hedefe ileten outbox.",
+    "description": "An outbox that stores messages in a transaction and delivers them after it commits.",
     "color": "#A34E0F",
     "glyph": "outbox"
   },
   {
     "name": "payment-mono",
-    "description": "Ödeme servislerine erişim için ortak arayüz ve sağlayıcılar.",
+    "description": "Common interfaces and providers for accessing payment services.",
     "color": "#7B2D36",
     "glyph": "payment"
   },
   {
     "name": "platform",
-    "description": "Leyyo marka varlıkları, proje renkleri, ikonları ve katalog üreticisi.",
+    "description": "Leyyo brand assets, project colors and icons, and the catalog generator.",
     "color": "#334D42",
     "glyph": "platform"
   },
   {
     "name": "playbook-mono",
-    "description": "Leyyo bileşenlerini ve uygulama örüntülerini gösteren rehber uygulamalar.",
+    "description": "Reference applications that demonstrate Leyyo components and application patterns.",
     "color": "#955426",
     "glyph": "playbook"
   },
   {
     "name": "protect-mono",
-    "description": "Uygulama verilerini ve belirteçleri korumak için amaç bazlı veri koruma bileşenleri.",
+    "description": "Purpose-specific components for protecting application data and tokens.",
     "color": "#5B362D",
     "glyph": "protect"
   },
   {
     "name": "publish",
-    "description": "Depoları denetleyen, karşılaştırmaları çalıştıran ve npm sürümlerini yayımlayan komutlar.",
+    "description": "Commands that check repositories, run comparisons, and publish npm releases.",
     "color": "#A64618",
     "glyph": "publish"
   },
   {
     "name": "pubsub-mono",
-    "description": "Konulara mesaj yayımlamak ve abone olmak için Pub/Sub adaptörleri.",
+    "description": "Pub/Sub adapters for publishing messages to topics and subscribing to them.",
     "color": "#932856",
     "glyph": "pubsub"
   },
   {
     "name": "queue-mono",
-    "description": "Arka plan işlerini kuyruğa eklemek ve işlemek için ortak altyapı.",
+    "description": "Shared infrastructure for enqueuing and processing background jobs.",
     "color": "#9D174D",
     "glyph": "queue"
   },
   {
     "name": "record-mono",
-    "description": "Leyyo kayıtları için anahtar, sürüm, geçerlilik süresi ve saklama sözleşmeleri.",
+    "description": "Contracts for Leyyo record keys, revisions, expiration, and storage.",
     "color": "#795C32",
     "glyph": "record"
   },
   {
     "name": "rule-mono",
-    "description": "DTO alanları için doğrulama ve dönüştürme kuralları.",
+    "description": "Validation and transformation rules for DTO fields.",
     "color": "#62573A",
     "glyph": "rule"
   },
   {
     "name": "rules",
-    "description": "Leyyo projelerinde Claude Code için geliştirilen ortak çalışma kuralları.",
+    "description": "Shared Claude Code working rules for Leyyo projects.",
     "color": "#494138",
     "glyph": "rules"
   },
   {
     "name": "samples-mono",
-    "description": "Leyyo paketlerinin kullanımlarını gösteren örnek uygulamalar.",
+    "description": "Example applications that demonstrate how to use Leyyo packages.",
     "color": "#4C652F",
     "glyph": "samples"
   },
   {
     "name": "scanner-mono",
-    "description": "Dosyaları zararlı yazılıma karşı taramak için ortak arayüz ve sağlayıcılar.",
+    "description": "Common interfaces and providers for scanning files for malware.",
     "color": "#595943",
     "glyph": "scanner"
   },
   {
     "name": "scheduler-mono",
-    "description": "Cron ve diğer zamanlama mekanizmalarıyla tekrarlayan işleri planlayan bileşenler.",
+    "description": "Components for scheduling recurring jobs with cron and other scheduling mechanisms.",
     "color": "#9C3F35",
     "glyph": "calendar"
   },
   {
     "name": "search-mono",
-    "description": "Arama kaynakları için ortak arayüz ve adaptörler.",
+    "description": "Common interfaces and adapters for search backends.",
     "color": "#0F766E",
     "glyph": "search"
   },
   {
     "name": "security-mono",
-    "description": "Kimlik doğrulama, erişim ilkeleri ve alan bazlı güvenlik kuralları.",
+    "description": "Authentication, access policies, and field-level security rules.",
     "color": "#3D4C36",
     "glyph": "security"
   },
   {
     "name": "server-mono",
-    "description": "HTTP sunucusu çalıştırmak ve istekleri işlemek için sunucu adaptörleri.",
+    "description": "Adapters for running HTTP servers and handling requests.",
     "color": "#224F42",
     "glyph": "server"
   },
   {
     "name": "site",
-    "description": "Leyyo’nun Astro ve Starlight tabanlı web sitesi ve dokümantasyonu.",
+    "description": "Leyyo’s website and documentation, built with Astro and Starlight.",
     "color": "#00675D",
     "glyph": "site"
   },
   {
     "name": "sms-mono",
-    "description": "SMS göndermek için ağ geçidi adaptörleri.",
+    "description": "Gateway adapters for sending SMS messages.",
     "color": "#893748",
     "glyph": "sms"
   },
   {
     "name": "sql-mono",
-    "description": "İlişkisel veritabanları için ortak SQL erişim katmanı ve adaptörler.",
+    "description": "A common SQL access layer and adapters for relational databases.",
     "color": "#365E2B",
     "glyph": "sql"
   },
   {
     "name": "template-mono",
-    "description": "Ortak arayüz üzerinden metin ve belge şablonlarını işleyen motorlar.",
+    "description": "Engines that render text and document templates through a common interface.",
     "color": "#8B620F",
     "glyph": "template"
   },
   {
     "name": "test-mono",
-    "description": "Leyyo uygulamaları ve sağlayıcıları için test araçları.",
+    "description": "Testing tools for Leyyo applications and providers.",
     "color": "#594D3B",
     "glyph": "test"
   },
   {
     "name": "text-mono",
-    "description": "Slug üretimi, harf biçimi dönüşümü ve DTO metin doğrulama araçları.",
+    "description": "Tools for generating slugs, converting letter case, and validating DTO text.",
     "color": "#8A4B40",
     "glyph": "text"
   },
   {
     "name": "timeseries-mono",
-    "description": "Zaman serisi veritabanlarına bağlanmak için ortak arayüz ve adaptörler.",
+    "description": "Common interfaces and adapters for time-series databases.",
     "color": "#495D15",
     "glyph": "timeseries"
   },
   {
     "name": "util-mono",
-    "description": "Leyyo projelerinde kullanılan genel amaçlı yardımcı kütüphaneler.",
+    "description": "General-purpose utility libraries used across Leyyo projects.",
     "color": "#276354",
     "glyph": "util"
   },
   {
     "name": "vector-mono",
-    "description": "Vektör veritabanlarında yükleme, sorgulama ve benzerlik arama adaptörleri.",
+    "description": "Adapters for loading, querying, and finding similar vectors in vector databases.",
     "color": "#004E42",
     "glyph": "vector"
   },
   {
     "name": "verdaccio",
-    "description": "Leyyo geliştirmelerinde kullanılan yerel npm paket kayıt sunucusu.",
+    "description": "The local npm package registry used for Leyyo development.",
     "color": "#226B2D",
     "glyph": "registry"
   },
   {
     "name": "vs-nest-mono",
-    "description": "Aynı servisleri Leyyo ve NestJS ile uygulayan karşılaştırma ve ölçüm projeleri.",
+    "description": "Side-by-side Leyyo and NestJS implementations and benchmarks for the same services.",
     "color": "#745143",
     "glyph": "compare"
   },
   {
     "name": "webhook-mono",
-    "description": "Web olaylarını kayıtlı adreslere gönderen ve gelen imzaları doğrulayan altyapı.",
+    "description": "Infrastructure for delivering webhooks and verifying incoming signatures.",
     "color": "#20604C",
     "glyph": "webhook"
   },
   {
     "name": "websocket-mono",
-    "description": "WebSocket sunucuları ve kalıcı çift yönlü bağlantılar için sağlayıcılar.",
+    "description": "Providers for WebSocket servers and persistent bidirectional connections.",
     "color": "#40744D",
     "glyph": "websocket"
   },
   {
     "name": "widecolumn-mono",
-    "description": "Satır anahtarları ve sütun aileleriyle çalışan veritabanları için adaptörler.",
+    "description": "Adapters for wide-column databases that use row keys and column families.",
     "color": "#454F22",
     "glyph": "widecolumn"
   }

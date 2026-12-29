@@ -1,68 +1,66 @@
 ﻿Proje,Ana renk,Açıklama
-.github,#403B3A,Leyyo’nun GitHub organizasyon profili ve ortak depo belgeleri.
-app-mono,#5D5146,Uygulamaların üzerinde kurulduğu ortak bileşenler.
-broker-mono,#8E2457,Mesaj broker’larına bağlanmak için ortak arayüz ve sağlayıcılar.
-bucket-mono,#8B4F1D,Nesne depolama servislerine erişim için bucket adaptörleri.
-cache-mono,#3F6212,Önbellek servisleri için ortak arayüz ve adaptörler.
-caller-mono,#A23540,Çağrı yaşam döngüsü için yeniden kullanılabilir ara katmanlar.
-cli-mono,#9A3412,"Leyyo monorepo’larını yönetmek, komut çalıştırmak ve paket yayımlamak için CLI."
-cloud-mono,#176B65,Bulut sağlayıcılarının kimlik bilgileri ve bağlantı ayarları.
-columnar-mono,#526620,Sütun odaklı veritabanlarına bağlanmak için adaptörler.
-common-mono,#285F47,"Leyyo’nun ortak çekirdeği, DTO altyapısı, hata tipleri ve altyapı sözleşmeleri."
-cqrs-mono,#9A3162,Komutları ve sorguları ilgili işleyicilere yönlendiren CQRS bileşenleri.
-delayed-mono,#9F2934,Belirli bir zamanda bir kez çalışacak kalıcı işler.
-doc-mono,#A16207,DTO ve tiplerden API belgeleri ile şema üreten sağlayıcılar.
-docker-compose,#75611A,Leyyo projelerinin geliştirme ve test ortamları için Docker Compose servisleri.
-document-mono,#7E5518,Belge tabanlı veritabanları için ortak arayüz ve adaptörler.
-email-mono,#A44146,E-posta göndermek için ortak arayüz ve sağlayıcılar.
-entity-mono,#805317,"Varlıkların modellenmesi, saklanması ve yaşam döngüsü için bileşenler."
-error-mono,#B4232D,Seçilen uygulama hatalarını maskeleyip hata izleme servislerine bildiren adaptörler.
-file-mono,#995B20,"Devam ettirilebilir dosya yükleme, doğrulama ve içerik inceleme bileşenleri."
-flow-mono,#8B214A,Durum makineleri ve telafi adımları içeren saga akışları.
-graphdb-mono,#25673F,Graf veritabanları için ortak bağlantı modeli ve adaptörler.
-graphql-mono,#A11E60,GraphQL API’leri ve resolver’lar için uygulama bileşenleri.
-grpc-mono,#733C42,gRPC servisleriyle iletişim kurmak için altyapı bileşenleri.
-history-mono,#665032,Kayıt değişikliklerinin ne zaman ve kim tarafından yapıldığını saklayan geçmiş katmanı.
-http-mono,#26746C,HTTP istemcileri için ortak arayüz ve adaptörler.
-i18n-mono,#57721F,"Yerelleştirilmiş metin katalogları, kaynak paketleri ve uzak metin servisi sözleşmesi."
-legacy-mono,#664538,"FTP, SFTP, SSH, LDAP, SOAP ve IMAP gibi eski sistemlere bağlantı adaptörleri."
-leyyo-ui-base,#77564C,Leyyo kullanıcı arayüzü projeleri için temel depo.
-llm-mono,#7F334B,Büyük dil modeli sağlayıcıları için ortak arayüz ve adaptörler.
-lock-mono,#554A40,Dağıtık işlerde süreli kilit ve kilit yenileme sağlayan altyapı.
-log-mono,#9F4B38,"Uygulama günlükleri için kayıt şemaları, yazıcılar ve sağlayıcılar."
-migrate-mono,#5D691B,Veri kaynaklarında sürümlü şema geçişleri ve başlangıç verileri için ortak motor.
-mqtt-mono,#3B6C2C,"MQTT yayınları, abonelikler ve IoT bağlantıları için sağlayıcılar."
-named-color,#9C4661,Adlandırılmış renkleri ve renk sınıflarını modelleyen kütüphane.
-newsql-mono,#29605B,Leyyo’nun SQL katmanı üzerinden NewSQL veritabanlarına bağlanan adaptörler.
-orm-mono,#376B5A,"Prisma, TypeORM ve diğer ORM’leri Leyyo’ya bağlayan adaptörler."
-outbox-mono,#A34E0F,İşlem içinde kaydedilen mesajları işlem tamamlandıktan sonra hedefe ileten outbox.
-payment-mono,#7B2D36,Ödeme servislerine erişim için ortak arayüz ve sağlayıcılar.
-platform,#334D42,"Leyyo marka varlıkları, proje renkleri, ikonları ve katalog üreticisi."
-playbook-mono,#955426,Leyyo bileşenlerini ve uygulama örüntülerini gösteren rehber uygulamalar.
-protect-mono,#5B362D,Uygulama verilerini ve belirteçleri korumak için amaç bazlı veri koruma bileşenleri.
-publish,#A64618,"Depoları denetleyen, karşılaştırmaları çalıştıran ve npm sürümlerini yayımlayan komutlar."
-pubsub-mono,#932856,Konulara mesaj yayımlamak ve abone olmak için Pub/Sub adaptörleri.
-queue-mono,#9D174D,Arka plan işlerini kuyruğa eklemek ve işlemek için ortak altyapı.
-record-mono,#795C32,"Leyyo kayıtları için anahtar, sürüm, geçerlilik süresi ve saklama sözleşmeleri."
-rule-mono,#62573A,DTO alanları için doğrulama ve dönüştürme kuralları.
-rules,#494138,Leyyo projelerinde Claude Code için geliştirilen ortak çalışma kuralları.
-samples-mono,#4C652F,Leyyo paketlerinin kullanımlarını gösteren örnek uygulamalar.
-scanner-mono,#595943,Dosyaları zararlı yazılıma karşı taramak için ortak arayüz ve sağlayıcılar.
-scheduler-mono,#9C3F35,Cron ve diğer zamanlama mekanizmalarıyla tekrarlayan işleri planlayan bileşenler.
-search-mono,#0F766E,Arama kaynakları için ortak arayüz ve adaptörler.
-security-mono,#3D4C36,"Kimlik doğrulama, erişim ilkeleri ve alan bazlı güvenlik kuralları."
-server-mono,#224F42,HTTP sunucusu çalıştırmak ve istekleri işlemek için sunucu adaptörleri.
-site,#00675D,Leyyo’nun Astro ve Starlight tabanlı web sitesi ve dokümantasyonu.
-sms-mono,#893748,SMS göndermek için ağ geçidi adaptörleri.
-sql-mono,#365E2B,İlişkisel veritabanları için ortak SQL erişim katmanı ve adaptörler.
-template-mono,#8B620F,Ortak arayüz üzerinden metin ve belge şablonlarını işleyen motorlar.
-test-mono,#594D3B,Leyyo uygulamaları ve sağlayıcıları için test araçları.
-text-mono,#8A4B40,"Slug üretimi, harf biçimi dönüşümü ve DTO metin doğrulama araçları."
-timeseries-mono,#495D15,Zaman serisi veritabanlarına bağlanmak için ortak arayüz ve adaptörler.
-util-mono,#276354,Leyyo projelerinde kullanılan genel amaçlı yardımcı kütüphaneler.
-vector-mono,#004E42,"Vektör veritabanlarında yükleme, sorgulama ve benzerlik arama adaptörleri."
-verdaccio,#226B2D,Leyyo geliştirmelerinde kullanılan yerel npm paket kayıt sunucusu.
-vs-nest-mono,#745143,Aynı servisleri Leyyo ve NestJS ile uygulayan karşılaştırma ve ölçüm projeleri.
-webhook-mono,#20604C,Web olaylarını kayıtlı adreslere gönderen ve gelen imzaları doğrulayan altyapı.
-websocket-mono,#40744D,WebSocket sunucuları ve kalıcı çift yönlü bağlantılar için sağlayıcılar.
-widecolumn-mono,#454F22,Satır anahtarları ve sütun aileleriyle çalışan veritabanları için adaptörler.
+.github,#403B3A,Organization profile and shared repository documents for Leyyo on GitHub.
+app-mono,#5D5146,Shared components for building Leyyo applications.
+broker-mono,#8E2457,Common interfaces and providers for connecting to message brokers.
+bucket-mono,#8B4F1D,Adapters for accessing object storage buckets.
+cache-mono,#3F6212,Common interfaces and adapters for cache services.
+caller-mono,#A23540,Reusable middleware for the call lifecycle.
+cli-mono,#9A3412,"Command-line tools for managing Leyyo monorepos, running commands, and publishing packages."
+cloud-mono,#176B65,Credentials and connection settings for cloud providers.
+columnar-mono,#526620,Adapters for connecting to column-oriented databases.
+common-mono,#285F47,"Leyyo’s shared core, DTO infrastructure, error types, and infrastructure contracts."
+cqrs-mono,#9A3162,CQRS components that route commands and queries to their handlers.
+delayed-mono,#9F2934,Persistent one-off jobs scheduled to run at a specified time.
+doc-mono,#A16207,Providers that generate API documentation and schemas from types and DTOs.
+docker-compose,#75611A,Docker Compose services for developing and testing Leyyo projects.
+document-mono,#7E5518,Common interfaces and adapters for document databases.
+email-mono,#A44146,Common interfaces and providers for sending email.
+entity-mono,#805317,"Components for modeling, storing, and managing the lifecycle of entities."
+error-mono,#B4232D,Adapters that mask selected application errors and report them to error trackers.
+file-mono,#995B20,"Components for resumable file uploads, validation, and content inspection."
+flow-mono,#8B214A,State machines and saga workflows with compensating steps.
+graphdb-mono,#25673F,A common connection model and adapters for graph databases.
+graphql-mono,#A11E60,Application components for GraphQL APIs and resolvers.
+grpc-mono,#733C42,Infrastructure components for communicating with gRPC services.
+history-mono,#665032,A history layer that records when records changed and who changed them.
+http-mono,#26746C,Common interfaces and adapters for HTTP clients.
+i18n-mono,#57721F,"Localized text catalogs, resource bundles, and a contract for remote text sources."
+legacy-mono,#664538,"Connection adapters for legacy systems such as FTP, SFTP, SSH, LDAP, SOAP, and IMAP."
+llm-mono,#7F334B,Common interfaces and adapters for large language model providers.
+lock-mono,#554A40,Infrastructure for leasing and renewing distributed locks.
+log-mono,#9F4B38,"Schemas, writers, and providers for application logs."
+migrate-mono,#5D691B,A shared engine for versioned schema migrations and seed data.
+mqtt-mono,#3B6C2C,"Providers for MQTT publishing, subscriptions, and IoT connections."
+newsql-mono,#29605B,Adapters that connect NewSQL databases through Leyyo’s SQL layer.
+orm-mono,#376B5A,"Adapters that connect Prisma, TypeORM, and other ORMs to Leyyo."
+outbox-mono,#A34E0F,An outbox that stores messages in a transaction and delivers them after it commits.
+payment-mono,#7B2D36,Common interfaces and providers for accessing payment services.
+platform,#334D42,"Leyyo brand assets, project colors and icons, and the catalog generator."
+playbook-mono,#955426,Reference applications that demonstrate Leyyo components and application patterns.
+protect-mono,#5B362D,Purpose-specific components for protecting application data and tokens.
+publish,#A64618,"Commands that check repositories, run comparisons, and publish npm releases."
+pubsub-mono,#932856,Pub/Sub adapters for publishing messages to topics and subscribing to them.
+queue-mono,#9D174D,Shared infrastructure for enqueuing and processing background jobs.
+record-mono,#795C32,"Contracts for Leyyo record keys, revisions, expiration, and storage."
+rule-mono,#62573A,Validation and transformation rules for DTO fields.
+rules,#494138,Shared Claude Code working rules for Leyyo projects.
+samples-mono,#4C652F,Example applications that demonstrate how to use Leyyo packages.
+scanner-mono,#595943,Common interfaces and providers for scanning files for malware.
+scheduler-mono,#9C3F35,Components for scheduling recurring jobs with cron and other scheduling mechanisms.
+search-mono,#0F766E,Common interfaces and adapters for search backends.
+security-mono,#3D4C36,"Authentication, access policies, and field-level security rules."
+server-mono,#224F42,Adapters for running HTTP servers and handling requests.
+site,#00675D,"Leyyo’s website and documentation, built with Astro and Starlight."
+sms-mono,#893748,Gateway adapters for sending SMS messages.
+sql-mono,#365E2B,A common SQL access layer and adapters for relational databases.
+template-mono,#8B620F,Engines that render text and document templates through a common interface.
+test-mono,#594D3B,Testing tools for Leyyo applications and providers.
+text-mono,#8A4B40,"Tools for generating slugs, converting letter case, and validating DTO text."
+timeseries-mono,#495D15,Common interfaces and adapters for time-series databases.
+util-mono,#276354,General-purpose utility libraries used across Leyyo projects.
+vector-mono,#004E42,"Adapters for loading, querying, and finding similar vectors in vector databases."
+verdaccio,#226B2D,The local npm package registry used for Leyyo development.
+vs-nest-mono,#745143,Side-by-side Leyyo and NestJS implementations and benchmarks for the same services.
+webhook-mono,#20604C,Infrastructure for delivering webhooks and verifying incoming signatures.
+websocket-mono,#40744D,Providers for WebSocket servers and persistent bidirectional connections.
+widecolumn-mono,#454F22,Adapters for wide-column databases that use row keys and column families.

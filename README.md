@@ -20,10 +20,10 @@ Python 3.10 veya üzeriyle, depo kökünde şu komutları çalıştırın.
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python commands/projects.py add events-mono "Uygulama olaylarını toplayan ve yönlendiren araçlar."
+.venv/bin/python commands/projects.py add events-mono "Tools for collecting and routing application events."
 ```
 
-Komut kullanılmamış bir ana renk seçer, proje adından bir harf simgesi üretir ve SVG, CSV, Markdown ve PDF dosyalarını günceller. Hazır bir simge için `--glyph flow`, belirli bir renk için örneğin `--color '#B54708'` kullanın. Simge seçenekleri `add --help` çıktısında listelenir.
+Kısa proje açıklamalarını İngilizce yazın. Komut kullanılmamış bir ana renk seçer, proje adından bir harf simgesi üretir ve SVG, CSV, Markdown ve PDF dosyalarını günceller. Hazır bir simge için `--glyph flow`, belirli bir renk için örneğin `--color '#B54708'` kullanın. Simge seçenekleri `add --help` çıktısında listelenir.
 
 Katalog verisini ya da bir simge çizimini elle düzenledikten sonra çıktıları yeniden üretin.
 
