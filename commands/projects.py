@@ -236,10 +236,11 @@ def readme_with_icon_grid(readme, rows):
         grid.append('  <tr>')
         for row in rows[offset:offset + columns]:
             name = row['name']
+            label = name.removesuffix('-mono')
             grid.append(
                 f'    <td align="center" width="124"><a href="https://github.com/leyyo-dev/{name}">'
-                f'<img src="icons/{name}.svg" width="56" height="56" alt=""><br>'
-                f'<sub>{name}</sub></a></td>'
+                f'<img src="icons/{name}.svg" width="56" height="56" alt="{label} on GitHub"></a><br>'
+                f'<sub>{label}</sub></td>'
             )
         grid.append('  </tr>')
     grid.append('</table>')
