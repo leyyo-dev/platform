@@ -2,14 +2,16 @@
 
 _Leyyo brand assets, project colors and icons, and the catalog generator._
 
-Leyyo’nun marka dosyaları, proje ikonları, ana renkleri ve kısa açıklamaları bu depoda tutulur.
+This repository is the source for Leyyo’s brand assets and each project’s icon, primary color, and short description.
 
-- [Proje kataloğu](docs/projects.md)
-- [PDF kataloğu](docs/leyyo-proje-katalogu.pdf)
-- [Proje renkleri ve açıklamaları (CSV)](catalog/colors.csv)
-- [Marka kılavuzu ve orijinal dosyalar](branding/README.md)
+- [Project catalog](docs/projects.md)
+- [PDF catalog](docs/leyyo-proje-katalogu.pdf)
+- [Project colors and descriptions (CSV)](catalog/colors.csv)
+- [Brand guidelines and original assets](branding/README.md)
 
-## Projeler
+<a name="projeler"></a>
+
+## Projects
 
 <!-- project-icons:start -->
 <table>
@@ -107,15 +109,17 @@ Leyyo’nun marka dosyaları, proje ikonları, ana renkleri ve kısa açıklamal
 </table>
 <!-- project-icons:end -->
 
-## Proje ikonları
+## Project icons
 
-Her SVG’de projenin simgesi ve Leyyo’nun `//` işareti beyaz zemin üzerinde yan yana durur. İlk `/` Leyyo mavisi (`#4F46E5`), ikinci `/` ise proje rengidir. Sol simge ve çerçeve de proje rengini kullanır. Ana renkler her proje için benzersizdir. Üretici mavi ve mor tonlarını proje paletinin dışında tutar ve proje rengiyle beyaz arasında en az 4,5:1 kontrast arar.
+Each SVG places the project symbol beside Leyyo’s `//` mark on a white background. The first slash uses Leyyo blue (`#4F46E5`). The second slash, the symbol, and the border use the project’s primary color. Each project has a unique primary color. The generator excludes blue and purple hues from the project palette and requires a contrast ratio of at least 4.5:1 against white.
 
-`catalog/projects.json` proje adı, kısa açıklama, ana renk ve simgenin kaynağıdır. Özgün proje simgelerinin vektör yolları `commands/glyphs.py` dosyasındadır. SVG’ler `icons/` klasöründe depo adıyla kaydedilir.
+`catalog/projects.json` stores each project’s name, short description, primary color, and symbol. The original symbols’ vector paths are in `commands/glyphs.py`. Each SVG in `icons/` is named after its repository.
 
-## Yeni proje ekleme
+<a name="yeni-proje-ekleme"></a>
 
-Python 3.10 veya üzeriyle, depo kökünde şu komutları çalıştırın.
+## Add a project
+
+Run these commands from the repository root with Python 3.10 or later.
 
 ```sh
 python3 -m venv .venv
@@ -123,16 +127,16 @@ python3 -m venv .venv
 .venv/bin/python commands/projects.py add events-mono "Tools for collecting and routing application events."
 ```
 
-Kısa proje açıklamalarını İngilizce yazın. Komut kullanılmamış bir ana renk seçer, proje adından bir harf simgesi üretir ve README’deki ikon ızgarasını, SVG’leri ve katalog dosyalarını günceller. Hazır bir simge için `--glyph flow`, belirli bir renk için örneğin `--color '#B54708'` kullanın. Simge seçenekleri `add --help` çıktısında listelenir.
+Write short project descriptions in English. The command chooses an unused primary color, derives a letter mark from the project name, and updates the README icon grid, SVGs, and catalog files. To use an existing symbol, pass `--glyph flow`. To specify a color, pass a value such as `--color '#B54708'`. Run `add --help` to see the available symbols.
 
-Katalog verisini ya da bir simge çizimini elle düzenledikten sonra çıktıları yeniden üretin.
+Rebuild the outputs after editing the catalog data or a symbol by hand.
 
 ```sh
 .venv/bin/python commands/projects.py build
 ```
 
-PDF üretimi Türkçe karakterleri destekleyen Arial, DejaVu Sans veya Liberation Sans kullanır. Özel TrueType dosyaları için `LEYYO_PDF_REGULAR_FONT` ve `LEYYO_PDF_BOLD_FONT` ortam değişkenlerini tanımlayabilirsiniz.
+The PDF generator uses Arial, DejaVu Sans, or Liberation Sans for Turkish character support. Set the `LEYYO_PDF_REGULAR_FONT` and `LEYYO_PDF_BOLD_FONT` environment variables to use custom TrueType fonts.
 
-## Marka varlıkları
+## Brand assets
 
-`branding/` Leyyo’nun orijinal işaretlerini, kelime logosunu ve favicon’larını içerir. Bunların üretimi ayrı bir [marka komutuyla](branding/README.md#generating-the-files) yapılır. Bu komut projenin SVG’leriyle birlikte kullanılan orijinal işaret geometrisini de üretir.
+`branding/` contains Leyyo’s original marks, wordmark, and favicons. The [brand asset generator](branding/README.md#generating-the-files) also produces the original slash paths used in the project SVGs.
