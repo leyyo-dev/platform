@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100" role="img" aria-label="cli-mono">
+  <title>cli-mono</title>
+  <rect x="2.5" y="2.5" width="95" height="95" rx="23.5" fill="#FFFFFF" stroke="#9A3412" stroke-width="5"/>
+  <path transform="translate(7 26)" d="M10 10h28a5 5 0 0 1 5 5v18a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5V15a5 5 0 0 1 5-5Zm2 9 6 5-6 5m13 0h9" fill="none" stroke="#9A3412" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(57 35) scale(.5)">
+    <path d="M44.5 0L37.17 0L0 57.59L7.39 57.59L44.5 0Z" fill="#4F46E5"/>
+    <path d="M70 0L62.67 0L25.5 57.59L32.9 57.59L70 0Z" fill="#9A3412"/>
+  </g>
+</svg>

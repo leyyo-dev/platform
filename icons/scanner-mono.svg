@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100" role="img" aria-label="scanner-mono">
+  <title>scanner-mono</title>
+  <rect x="2.5" y="2.5" width="95" height="95" rx="23.5" fill="#FFFFFF" stroke="#595943" stroke-width="5"/>
+  <path transform="translate(7 26)" d="M17 7H7v10m24-10h10v10M7 31v10h10m24-10v10H31M12 24h24m-17-7h10v14H19z" fill="none" stroke="#595943" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g transform="translate(57 35) scale(.5)">
+    <path d="M44.5 0L37.17 0L0 57.59L7.39 57.59L44.5 0Z" fill="#4F46E5"/>
+    <path d="M70 0L62.67 0L25.5 57.59L32.9 57.59L70 0Z" fill="#595943"/>
+  </g>
+</svg>
