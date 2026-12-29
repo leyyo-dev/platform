@@ -222,6 +222,30 @@ def write(path, data):
             temp.unlink(missing_ok=True)
 
 
+def readme_with_icon_grid(readme, rows):
+    start = '<!-- project-icons:start -->'
+    end = '<!-- project-icons:end -->'
+    before, _, remainder = readme.partition(start)
+    _, _, after = remainder.partition(end)
+    if readme.count(start) != 1 or remainder.count(end) != 1:
+        raise ValueError('README ikon ızgarasının başlangıç ve bitiş işaretleri eksik veya yineleniyor.')
+
+    grid = ['<table>']
+    columns = 5
+    for offset in range(0, len(rows), columns):
+        grid.append('  <tr>')
+        for row in rows[offset:offset + columns]:
+            name = row['name']
+            grid.append(
+                f'    <td align="center" width="124"><a href="https://github.com/leyyo-dev/{name}">'
+                f'<img src="icons/{name}.svg" width="56" height="56" alt=""><br>'
+                f'<sub>{name}</sub></a></td>'
+            )
+        grid.append('  </tr>')
+    grid.append('</table>')
+    return before + start + '\n' + '\n'.join(grid) + '\n' + end + after
+
+
 def build(rows):
     rows.sort(key=lambda row: row['name'])
     validate(rows)
@@ -230,6 +254,8 @@ def build(rows):
     if len(slash_paths) != 2:
         raise ValueError('Leyyo işareti tam iki SVG path içermeli.')
     icons = {row['name']: svg_icon(row, slash_paths) for row in rows}
+    readme = ROOT / 'README.md'
+    updated_readme = readme_with_icon_grid(readme.read_text(encoding='utf-8'), rows)
 
     table = ['# Projeler', '', f'{len(rows)} proje. [PDF kataloğu](leyyo-proje-katalogu.pdf).', '',
              '| İkon | Proje | Ana renk | Açıklama |', '| --- | --- | --- | --- |']
@@ -247,6 +273,7 @@ def build(rows):
     pdf = pdf_catalog(rows, icons)
     for name, icon in icons.items():
         write(ROOT / 'icons' / f'{name}.svg', icon.encode())
+    write(readme, updated_readme.encode())
     write(ROOT / 'catalog/colors.csv', palette.getvalue().encode('utf-8-sig'))
     write(ROOT / 'docs/projects.md', ('\n'.join(table) + '\n').encode())
     write(ROOT / 'docs/leyyo-proje-katalogu.pdf', pdf)
