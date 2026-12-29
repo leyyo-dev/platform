@@ -1,5 +1,7 @@
 # Leyyo Platform
 
+_Leyyo brand assets, project colors and icons, and the catalog generator._
+
 Leyyo’nun marka dosyaları, proje ikonları, ana renkleri ve kısa açıklamaları bu depoda tutulur.
 
 - [Proje kataloğu](docs/projects.md)
